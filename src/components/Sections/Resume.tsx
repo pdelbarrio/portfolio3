@@ -8,14 +8,14 @@ export function Resume() {
   return (
     <div className="space-y-4 text-sm">
       <a
-        href="https://res.cloudinary.com/getoutbcn/image/upload/v1784396313/PablodelBarrioSpanishCV2026_oysxic.pdf"
+        href="https://res.cloudinary.com/getoutbcn/image/upload/v1787049474/PablodelBarrioSpanishCV2026_ymvbuh.pdf"
         target="_blank"
         className="block border border-accent-green text-accent-green px-4 py-3 hover:bg-accent-green/10 text-center"
       >
         {t("spanish")}
       </a>
       <a
-        href="https://res.cloudinary.com/getoutbcn/image/upload/v1784396313/PablodelBarrioEnglishCV2026_uwnu6p.pdf"
+        href="https://res.cloudinary.com/getoutbcn/image/upload/v1787049473/PablodelBarrioEnglishCV2026_y59q92.pdf"
         target="_blank"
         className="block border border-accent-green text-accent-green px-4 py-3 hover:bg-accent-green/10 text-center"
       >
