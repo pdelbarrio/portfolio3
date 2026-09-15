@@ -62,28 +62,20 @@ export function TerminalMenu() {
               <Cursor />
             </p>
             <div className="mt-4 flex justify-center gap-2">
-              <button
-                onClick={() => router.replace(pathname, { locale: "es" })}
-                className={`text-xs px-2 py-0.5 cursor-pointer ${
-                  locale === "es"
-                    ? "text-accent-green border border-accent-green"
-                    : "text-text-dim hover:text-text-primary"
-                }`}
-                disabled={locale === "es"}
-              >
-                ES
-              </button>
-              <button
-                onClick={() => router.replace(pathname, { locale: "en" })}
-                className={`text-xs px-2 py-0.5 cursor-pointer ${
-                  locale === "en"
-                    ? "text-accent-green border border-accent-green"
-                    : "text-text-dim hover:text-text-primary"
-                }`}
-                disabled={locale === "en"}
-              >
-                EN
-              </button>
+              {(["es", "ca", "en"] as const).map((lang) => (
+                <button
+                  key={lang}
+                  onClick={() => router.replace(pathname, { locale: lang })}
+                  className={`text-xs px-2 py-0.5 cursor-pointer ${
+                    locale === lang
+                      ? "text-accent-green border border-accent-green"
+                      : "text-text-dim hover:text-text-primary"
+                  }`}
+                  disabled={locale === lang}
+                >
+                  {lang === "ca" ? "CAT" : lang.toUpperCase()}
+                </button>
+              ))}
             </div>
           </div>
 
