@@ -13,7 +13,7 @@
     "close": "X"
   },
   "about": {
-    "text": "Software developer based in Barcelona. Skilled in the React and Next.js ecosystem, with a focus on front-end development but a full-stack perspective. I integrate AI into my development workflow to adapt to any technology or context.",
+    "text": "IT professional with over ten years of experience in technical support, software development, and B2B systems integration. In web development, I specialize in frontend with a full-stack perspective. I combine troubleshooting and incident resolution with application development and maintenance. I keep my knowledge up to date and incorporate artificial intelligence tools into my workflow to improve productivity and solve complex problems.",
     "links": {
       "linkedin": "https://www.linkedin.com/in/pablo-del-barrio",
       "github": "https://github.com/pdelbarrio",
@@ -21,24 +21,30 @@
     }
   },
   "skills": {
-    "currentTitle": "Current stack",
-    "current": [
-      "JavaScript",
-      "TypeScript",
-      "React",
-      "Next.js",
-      "Tailwind",
-      "Styled Components",
-      "Supabase",
-      "Node.js",
-      "Mongodb",
-      "SQL",
-      "Docker",
-      "REST APIs",
-      "Git",
-      "Jest",
-      "Cypress",
-      "PWA"
+    "title": "Technologies and skills",
+    "groups": [
+      {
+        "title": "Web development",
+        "subgroups": [
+          {
+            "label": "Frontend:",
+            "skills": ["JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS"]
+          },
+          {
+            "label": "Backend and data:",
+            "skills": ["Node.js", "APIs REST", "SQL", "PostgreSQL", "Supabase", "MongoDB"]
+          }
+        ]
+      },
+      {
+        "title": "Support and integration",
+        "skills": ["Application support", "Incident management", "B2B/EDI", "XML", "SQL Server"],
+        "description": "Maintenance and fixing of legacy applications with C# and ASP.NET MVC."
+      },
+      {
+        "title": "AI applied to development",
+        "description": "Use of AI to implement tests, diagnose incidents, and apply changes to existing code."
+      }
     ],
     "learningTitle": "Learning",
     "learning": [

@@ -13,7 +13,7 @@
     "close": "X"
   },
   "about": {
-    "text": "Desenvolupador de software amb base a Barcelona. Format en l'ecosistema React i Next.js, amb focus en frontend però amb perspectiva fullstack. Amb la IA integrada al flux de desenvolupament per adaptar-me a qualsevol tecnologia o context.",
+    "text": "Professional IT amb més de deu anys de trajectòria en suport tècnic, desenvolupament de software i integració de sistemes B2B. En el desenvolupament web m'especialitzo en frontend amb perspectiva full stack. Combino el diagnòstic i la resolució d'incidències amb el desenvolupament i el manteniment d'aplicacions. Mantinc els coneixements al dia i incorporo eines d'intel·ligència artificial al meu flux de treball per millorar la productivitat i resoldre problemes complexos.",
     "links": {
       "linkedin": "https://www.linkedin.com/in/pablo-del-barrio",
       "github": "https://github.com/pdelbarrio",
@@ -21,24 +21,49 @@
     }
   },
   "skills": {
-    "currentTitle": "Stack actual",
-    "current": [
-      "JavaScript",
-      "TypeScript",
-      "React",
-      "Next.js",
-      "Tailwind",
-      "Styled Components",
-      "Supabase",
-      "Node.js",
-      "Mongodb",
-      "SQL",
-      "Docker",
-      "REST APIs",
-      "Git",
-      "Jest",
-      "Cypress",
-      "PWA"
+    "title": "Tecnologies i competències",
+    "groups": [
+      {
+        "title": "Desenvolupament web",
+        "subgroups": [
+          {
+            "label": "Frontend:",
+            "skills": [
+              "JavaScript",
+              "TypeScript",
+              "React",
+              "Next.js",
+              "Tailwind CSS"
+            ]
+          },
+          {
+            "label": "Backend i dades:",
+            "skills": [
+              "Node.js",
+              "APIs REST",
+              "SQL",
+              "PostgreSQL",
+              "Supabase",
+              "MongoDB"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Suport i integració",
+        "skills": [
+          "Suport d'aplicacions",
+          "Gestió d'incidències",
+          "B2B/EDI",
+          "XML",
+          "SQL Server"
+        ],
+        "description": "Manteniment i correcció d'aplicacions legacy amb C# i ASP.NET MVC."
+      },
+      {
+        "title": "IA aplicada al desenvolupament",
+        "description": "Ús d'IA per implementar proves, diagnosticar incidències i aplicar canvis en codi existent."
+      }
     ],
     "learningTitle": "Aprenent",
     "learning": [
