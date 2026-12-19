@@ -1,7 +1,7 @@
 {
   "site": {
     "title": "Pablo del Barrio",
-    "subtitle": "Developer",
+    "subtitle": "Development | Support & Integration",
     "nav": {
       "about": "ABOUT",
       "skills": "SKILLS",
@@ -28,17 +28,36 @@
         "subgroups": [
           {
             "label": "Frontend:",
-            "skills": ["JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS"]
+            "skills": [
+              "JavaScript",
+              "TypeScript",
+              "React",
+              "Next.js",
+              "Tailwind CSS"
+            ]
           },
           {
             "label": "Backend and data:",
-            "skills": ["Node.js", "APIs REST", "SQL", "PostgreSQL", "Supabase", "MongoDB"]
+            "skills": [
+              "Node.js",
+              "APIs REST",
+              "SQL",
+              "PostgreSQL",
+              "Supabase",
+              "MongoDB"
+            ]
           }
         ]
       },
       {
         "title": "Support and integration",
-        "skills": ["Application support", "Incident management", "B2B/EDI", "XML", "SQL Server"],
+        "skills": [
+          "Application support",
+          "Incident management",
+          "B2B/EDI",
+          "XML",
+          "SQL Server"
+        ],
         "description": "Maintenance and fixing of legacy applications with C# and ASP.NET MVC."
       },
       {
